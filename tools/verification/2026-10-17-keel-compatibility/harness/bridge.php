@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       WP Texturize Inline Quote Fix
- * Plugin URI:        https://github.com/dknauss/wp-texturize-inline-quote-fix
+ * Plugin URI:        https://github.com/newlocalmedia/wp-texturize-inline-quote-fix
  * Description:       Stopgap for WordPress core Trac #18549 — corrects quotes and apostrophes that wptexturize() curls the wrong way immediately after a closing inline HTML tag. Remove once the core fix lands.
  * Version:           0.1.0
  * Requires at least: 5.0

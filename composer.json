@@ -1,5 +1,5 @@
 {
-    "name": "dknauss/wp-texturize-inline-quote-fix",
+    "name": "newlocalmedia/wp-texturize-inline-quote-fix",
     "description": "Feature plugin for locale-aware WordPress inline quote context.",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
